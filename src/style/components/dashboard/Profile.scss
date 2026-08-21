@@ -1,0 +1,319 @@
+.profile {
+  margin-top: -1.11vw;
+  margin-bottom: 1.67vw;
+}
+.profile h2 {
+  font-weight: 400;
+  font-size: 2.08125vw;
+  color: #3a3a3a;
+  line-height: 2.08125vw;
+}
+.profile .profile-tab {
+  margin: 0.55vw 0 1.65vw 0;
+}
+
+.profile-info-form {
+  .spinner-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .spinner {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, 50%);
+    }
+  }
+  form {
+    background-color: #ffffffe5;
+    border-radius: 0.21vw;
+    box-shadow: 0px 4px 7.4px 0px rgba(190, 190, 190, 0.2509803922);
+    padding: 2.775vw 4.44vw 2.775vw 4.44vw;
+    margin-top: 1.11vw;
+    .profile-info-container,
+    .profile-detail-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      align-items: center;
+      justify-content: space-between;
+      margin: 1.11vw 0;
+    }
+    .button-wrapper {
+      text-align: end;
+      width: calc(100% - 6.3825vw);
+    }
+    .button-wrapper button {
+      font-size: 0.91vw;
+      line-height: 1.25vw;
+      font-weight: 500;
+      margin: 1.11vw 0.2775vw;
+      padding: 0.8325vw 2.22vw;
+    }
+    .button-wrapper button:nth-child(1) {
+      color: #ee3a24;
+      border: 1px solid #ee3a24;
+      background-color: #fff;
+      border-radius: 0.21vw;
+      cursor: pointer;
+    }
+
+    .button-wrapper button:nth-child(2):disabled {
+      background: #4d4d4d33;
+      border: 1px solid #4d4d4d33;
+      color: #2e2e2e99;
+      cursor: default;
+    }
+    .button-wrapper button:nth-child(2) {
+      background-color: #ee3a24;
+      border: 1px solid #ee3a24;
+      color: #fff;
+      border-radius: 0.21vw;
+      cursor: pointer;
+    }
+    .contact-info,
+    .profile-details {
+      display: flex;
+      align-items: center;
+      justify-content: left;
+    }
+    .company-name {
+      margin: 0 1.11vw;
+    }
+    .edit {
+      text-align: end;
+      position: relative;
+      right: 6.66vw;
+    }
+    .contact-info .country-code {
+      width: auto;
+    }
+    .contact-info .country-code select {
+      width: 100%;
+      margin-right: 2.5vw;
+    }
+    .profile-info-container div {
+      width: calc(100% - 7.77vw);
+    }
+    .contact-info-container {
+      width: 100% !important;
+    }
+
+    .mobile-number {
+      width: 100% !important;
+      margin-left: 0.555vw !important;
+    }
+    .profile-info-container input,
+    .contact-info-container input {
+      width: 100%;
+    }
+
+    .profile-info-container select {
+      width: calc(100% + 1.35vw);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+    .profile-info-container select {
+      background: url("../../../assets/svg/select-arrow.svg") no-repeat;
+      background-color: #fff;
+    }
+
+    /* to change arrow fill color, add %23 infront of hex color */
+    .profile-info-container select {
+      background-size: 0.754rem;
+      background-position: calc(100% - 0.555vw) 1vw;
+      background-repeat: no-repeat;
+    }
+
+    .profile-info-container select:disabled {
+      cursor: default;
+      background-color: light-dark(
+        rgba(239, 239, 239, 0.3),
+        rgba(59, 59, 59, 0.3)
+      );
+      // color: light-dark(rgb(84, 84, 84), rgb(170, 170, 170));
+      border: 1px solid var(--Grey, #737373);
+      // background: rgba(239,239,239,0.3);
+      // border: 1px solid var(--Grey, #737373);
+      //   cursor: default;
+      // color: rgb(97, 97, 97);
+      opacity: 1;
+      font-size: 0.8325vw;
+      font-weight: 400;
+      line-height: 1.25vw;
+      color: #616161;
+    }
+    .profile-info-form input:hover,
+    .profile-info-form select:hover {
+      outline: none !important;
+      box-shadow: none !important;
+      border: 1px solid var(--Grey, #737373);
+    }
+
+    .profile-info-container input,
+    .profile-info-container select {
+      border: 1px solid var(--Grey, #737373);
+      padding: 0.555vw;
+    }
+    .profile-info-container input,
+    .profile-info-container select {
+      font-weight: 400;
+      font-size: 0.84vw;
+      line-height: 1.25vw;
+      color: #616161;
+    }
+    .profile-img {
+      width: 5.02vw;
+      height: 5.02vw;
+      border-radius: 50%;
+      box-shadow: 0 0 0.21vw gainsboro;
+    }
+    .profile-img {
+      .sb-avatar {
+        width: 5.0296875vw !important;
+        height: 5.0296875vw !important;
+        .sb-avatar__text {
+          width: 5.0296875vw !important;
+          height: 5.0296875vw !important;
+          .sb-avatar__text div {
+            font-size: 1.67vw !important;
+          }
+        }
+      }
+    }
+    label {
+      display: block;
+      margin-top: 0.555vw;
+      margin-bottom: 0.18vw;
+      color: #3a3a3a;
+      font-weight: 400;
+      line-height: 1.25vw;
+      font-size: 0.92vw;
+      letter-spacing: 2%;
+    }
+    .edit p {
+      color: #ee3a24;
+      font-weight: 400;
+      line-height: 1.25vw;
+      font-size: 0.92vw;
+      letter-spacing: 2%;
+    }
+    .company-name p:nth-child(1) {
+      color: #3a3a3a;
+      font-weight: 500;
+      line-height: 1.25vw;
+      font-size: 1.05vw;
+      letter-spacing: 2%;
+    }
+    .company-name p:nth-child(2) {
+      color: #616161;
+      font-weight: 400;
+      line-height: 1.25vw;
+      font-size: 0.84vw;
+      letter-spacing: 2%;
+    }
+  }
+}
+// @media only screen  and  (max-width: 500px) {
+
+//   .profile-info-form {
+//     form {
+//   .profile-details{
+// display: block;
+//   }
+//   .company-name {
+//     margin: 1rem 0;
+//     word-break: break-word;
+//     text-align: center;
+// }
+// .profile-img {
+// margin: auto;
+// }
+//   }
+// }
+// }
+
+// @media only screen  and  (max-width: 600px) {
+//   .profile{
+//     margin-left: 1rem;
+//      margin-right: 1rem;
+//   }
+// }
+// @media only screen and (min-width: 601px) and  (max-width: 768px) {
+//   .profile{
+//      margin-left: 1.5rem;
+//      margin-right: 1.5rem;
+//   }
+// }
+
+// @media only screen  and  (max-width: 575px) {
+
+//   .profile-info-form {
+//     form {
+//       margin-left: 0rem;
+//       padding: 2.5rem 2rem;
+
+//       .profile-detail-container{
+//     display: grid;
+//     grid-template-columns: repeat(1, 1fr);
+//   align-items: center;
+//   }
+//   .edit{
+//     right: 0rem;
+//   }
+// }
+//   }}
+//   @media only screen  and (min-width: 576px) and (max-width: 767px) {
+
+//     .profile-info-form {
+//       form {
+
+//     .edit{
+//       right: 0rem;
+//     }
+//   }
+//     }}
+// @media only screen  and  (max-width: 768px) {
+
+//   .profile-info-form {
+//     form {
+//       margin-left: 0rem;
+//       padding: 2.5rem 2rem;
+
+//       .profile-info-container{
+//     display: grid;
+//     grid-template-columns: repeat(1, 1fr);
+//   align-items: center;
+//   }
+//   .profile-info-container div{
+//     width: calc(100% - 1rem);
+//   }
+
+// }
+//   }
+// }
+
+// @media only screen  and  (min-width: 769px) and  (max-width: 1100px)  {
+
+//   .profile-info-form {
+//     form {
+//       margin-left: 0rem;
+//       padding: 2.5rem 2rem;
+
+//       .profile-info-container{
+//     display: grid;
+//     grid-template-columns: repeat(2, 1fr);
+//   align-items: center;
+//   }
+//   .profile-info-container div{
+//     width: calc(100% - 3rem);
+//   }
+//   .edit{
+//     right: 2.5rem;
+//   }
+// }
+//   }
+// }

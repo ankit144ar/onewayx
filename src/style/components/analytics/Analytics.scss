@@ -1,0 +1,52 @@
+.analytic{
+    h2.title{
+        font-weight: 400;
+        font-size: 2.2vw;
+        color: #3A3A3A;
+        margin-bottom: 1.5vw;
+    }
+    .tab-container{
+        margin-bottom: 1.5vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        button{
+            border: none;
+            font-size: 1.05vw;
+            line-height: 1.25vw;
+            font-weight: 400;
+            color: #3A3A3A;
+            cursor: pointer;
+            background-color: transparent;
+            padding: 0.555vw;
+            margin-right: 1.5vw;
+            &:after{
+                width:calc(100% - 1.11vw);
+                left: .555vw;
+            }
+            
+            &:first-child{
+                padding-left: 0;
+                &:after{
+                    width:calc(100% - .555vw);
+                    left:0;
+                }
+            }
+            &.active {
+                position: relative;
+
+                &:after {
+                    content: '';
+                    position: absolute;
+                    height: 3px;
+                    bottom: 0;
+                    background: #EE3A24;
+                }
+            }
+        }
+    }
+}
+
+
+
+

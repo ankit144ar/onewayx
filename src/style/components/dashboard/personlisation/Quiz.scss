@@ -1,0 +1,253 @@
+.screen{
+    overflow: scroll;
+    position: relative;
+   height: 50vh;
+    background-color: #f1f1f1;
+    margin-top: 2.5vw;
+    &.fullscreen {
+        position: fixed;
+        width: 100vw;
+        height: 97vh;
+        top: 0;
+        right: 0;
+        z-index: 999;
+        padding: 1vh 0;
+        margin-top: 6vh;
+    }  
+    .expand{
+        position: absolute;
+        top: 2vw;
+        right: 1vw;
+        cursor: pointer;  
+        z-index: 999;       
+      
+    }
+    .bcd {
+        width: max-content !important;
+        margin: 0 auto;
+      }
+      
+      input[type="text"] {
+        width: 100%;
+      }
+      
+      .child,
+      .child2 {
+        position: relative;
+      }
+      
+      .child:has(div):before {
+        content: "";
+        background: #ee3a24;
+        position: absolute;
+        width: 1px;
+        height: 1.4vw;
+        top: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      
+      .child2:has(div):after {
+        content: "";
+        background: #ee3a24;
+        position: absolute;
+        width: 1px;
+        height: 1.3vw;
+        top: -1.5vw;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      
+      .child > div:after,
+      .child2 > div:after {
+        content: "";
+        background: #ee3a24;
+        position: absolute;
+        width: 1px;
+        height: 1.7vw;
+        top: -2px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      
+      .child > div:before {
+        content: "";
+        background: #ee3a24;
+        position: absolute;
+        width: 105%;
+        height: 1px;
+        top: -2px;
+      }
+      
+      .child > div:first-child:before {
+        content: "";
+        background: #ee3a24;
+        position: absolute;
+        width: 51%;
+        height: 1px;
+        top: -2px;
+        left: 50%;
+        transform: translateX(0%);
+      }
+      .child > div:last-child:before {
+        content: "";
+        background: #ee3a24;
+        position: absolute;
+        width: 51%;
+        height: 1px;
+        top: -2px;
+        right: 50%;
+        transform: translateX(0%);
+      }
+      button.text-button {
+        min-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #ee3a24;
+        gap: 5px;
+        padding: 0.75vw calc(1vw + 20px) 0.75vw 1vw;
+        border: 0;
+        border-radius: 0.5vw;
+        color: #ffe;
+        font-weight: 500;
+        font-size: 0.95vw;
+        line-height: 1vw;
+        width: max-content;
+        position: relative;      
+        .dots {
+          position: absolute;
+          right: 10px;
+          cursor: pointer;
+          padding: 0 5px;
+        }
+        &.answer {
+          box-shadow: 0px 4px 4px 0px #0000000D;
+          background: #fff;
+          z-index: 4;
+          color: #ee3a24;
+          path{
+          fill: #ee3a24;
+        }
+        }
+        &.env {
+          border: 1px solid #EE3A24;
+          box-shadow: 0px 4px 4px 0px #0000000D;
+          background: #fff;
+          z-index: 4;
+          color: #258FBC;
+          padding: calc(0.75vw - 1px) calc(1vw + 20px - 1px) calc(0.75vw - 1px) calc(1vw - 1px);
+          path{
+            stroke: #258FBC;
+          }
+        }
+        
+      }
+      
+      .node > div {
+        position: relative;
+        .set-title {
+          position: absolute;
+          right: 0;
+          transform: translateX(calc(100% - 1.5vw));
+          padding: 0.75vw;
+          background: #fff;
+          top: calc(100% + 0.5vw);
+          border-radius: 0.3vw;
+          width: max-content;
+          z-index: 10;
+          input {
+            display: block;
+            border-radius: 0;
+            border: 0.5px solid #000;
+            padding: 0.4vw;
+            font-size: 1vw;
+            font-weight: 400;
+            margin-bottom: 0.75vw;
+          }
+          button {
+            margin: 0 0 0 auto;
+            display: block;
+            padding: 0.25vw 0.75vw;
+            border: 1px solid #ee3a24;
+            border-radius: 0.2vw;
+            background-color: #fff;
+            color: #ee3a24;
+            font-size: 1vw;
+            font-weight: 400;
+            cursor: pointer;
+          }
+        }
+      
+        .select-env {
+          position: absolute;
+          right: 0;
+          transform: translateX(calc(100% - 1.5vw));
+          padding: 0.75vw;
+          background: #fff;
+          top: calc(100% + 0.5vw);
+          border-radius: 0.3vw;
+          width: max-content;
+          z-index: 10;
+          p {
+            font-size: 1vw;
+            color: #000;
+            font-weight: 400;
+            margin-bottom: 0.25vw;
+          }
+          select {
+            display: block;
+            border-radius: 0;
+            border: 0.5px solid #000;
+            padding: 0.4vw;
+            font-size: 1vw;
+            font-weight: 400;
+            margin-bottom: 0.25vw;
+          }
+          button {
+            margin: 0 0 0 auto;
+            display: block;
+            padding: 0.25vw 0.75vw;
+            border: 1px solid #ee3a24;
+            border-radius: 0.2vw;
+            background-color: #fff;
+            color: #ee3a24;
+            font-size: 1vw;
+            font-weight: 400;
+            cursor: pointer;
+          }
+        }
+      
+        .node-action-button {
+          position: absolute;
+          right: 0;
+          transform: translateX(calc(100% - 1.5vw));
+          padding: 0.75vw;
+          background: #fff;
+          top: calc(100% + 0.5vw);
+          border-radius: 0.3vw;
+          width: 175px;
+          z-index: 9;
+          button {
+            width: 100%;
+            border: 0;
+            font-size: 1vw;
+            font-weight: 400;
+            padding: 0.5vw 1vw;
+            margin-bottom: 0.5vw;
+            border-radius: 0.3vw;
+            background-color: #fff;
+            &:disabled {
+              border: 0;
+              color: #808080;
+              cursor: default;
+            }
+            &:hover {
+              background-color: #f0f0f0;
+              cursor: pointer;
+            }
+          }
+        }
+      }
+      
+}

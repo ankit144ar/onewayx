@@ -1,0 +1,40 @@
+.data-counter {
+    background: rgba(255, 255, 255, .9);
+    padding: 1.5vw;
+    box-shadow: 0px 4px 7.4px 0px #BEBEBE40;
+    border-radius: 0.3vw;
+    width: 100%;
+    h6 {
+        font-weight: 400;
+        line-height: 1vw;
+        font-size: .75vw;
+        padding-bottom: .15vw;
+    }
+    div{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: .5vw;
+        p.counter{
+            font-weight: 500;
+            font-size: 1.12vw;
+        }
+        p.percent{
+            font-size: .69vw;
+            font-weight: 400;
+            padding: .2vw;
+            border-radius: .1vw;
+            width: max-content;
+            height: unset;
+            &.increment {
+                color: #1FB02E;
+                background: #B6E5D799;                
+            }
+            &.decrement {
+                color: #ee3a24;
+                background: rgba(238, 58, 36, 0.2705882353);              
+            }
+        }
+
+    }
+}

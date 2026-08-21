@@ -1,0 +1,200 @@
+.subscription-container {
+  .subscription-heading h2 {
+    font-weight: 400;
+    line-height: 2.08125vw;
+    letter-spacing: -2%;
+    font-size: 2.08125vw;
+  }
+  .subscription-wrapper {
+    background: radial-gradient(
+      100% 100% at 0% 0%,
+      rgba(255, 255, 255, 0.4) 0%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    border-radius: 0.20868vw;
+    border: 2px solid;
+    box-shadow: 0px 4px 7.4px 0px rgba(190, 190, 190, 0.2509803922);
+    border-image-source: linear-gradient(
+      169.15deg,
+      rgba(255, 255, 255, 0.4) 0%,
+      rgba(238, 237, 237, 0.2) 96.79%
+    );
+    padding: 2.5vw 2.22vw;
+    margin-top: 1.11vw;
+  }
+  .react-switch-bg {
+    border-radius: 0.97125vw !important;
+  }
+  .side-nav .main-content .subscription-container .subscription-wrapper {
+    width: 61.43108vw;
+  }
+  table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+  }
+  td.table-col {
+    padding: 1.665vw 0.555vw 1.2vw;
+  }
+  th:nth-child(2) > div,
+  th:nth-child(3) > div,
+  th:nth-child(4) > div {
+    background: linear-gradient(45deg, #b01f8d, #2e3896);
+    box-shadow: 0px 4px 7.4px 0px rgba(190, 190, 190, 0.2509803922);
+    color: #ffffff;
+    font-weight: 400;
+    line-height: 1.24875vw;
+    padding: 0.555vw 1.665vw;
+    border-radius: 0.20868vw;
+    margin: 0 0.555vw;
+    text-align: left;
+    border-bottom: 0px;
+    position: relative;
+  }
+  th.active {
+    background: linear-gradient(45deg, #9747ff, #ee3a24);
+    box-shadow: 0px 4px 7.4px 0px rgba(190, 190, 190, 0.2509803922);
+    color: #ffffff;
+    font-weight: 400;
+    line-height: 1.24875vw;
+    padding: 0.555vw 1.665vw;
+    border-radius: 0.20868vw;
+    transform: scale(1.25);
+    transform: translate(0, -0.69375vw);
+    margin: 0.2775vw;
+    text-align: left;
+  }
+  .first-table-row td {
+    border: none;
+  }
+  tr td:nth-child(1) {
+    text-align: left;
+  }
+
+  .button-row td {
+    border-bottom: 0px;
+  }
+
+  .button-row td {
+    border-bottom: 0px;
+  }
+  td {
+    border-bottom: 0.7px solid #ababab;
+    text-align: center;
+    padding: 1.665vw 0.555vw 0.555vw 0.555vw;
+    font-weight: 600;
+    font-size: 0.90243vw;
+    line-height: 1.24875vw;
+    color: #000000;
+  }
+  td.active {
+    border-bottom: 1px solid #ababab;
+    text-align: center;
+    padding: 1.665vw 0.555vw 0.555vw 0.555vw;
+    font-weight: 500;
+    font-size: 0.90243vw;
+    line-height: 1.24875vw;
+    color: #000000;
+    //  background-color: gainsboro;
+  }
+  .table-sub {
+    .caption {
+      font-size: 0.88vw;
+      position: absolute;
+      top: 3%;
+      right: 3%;
+    }
+
+    .sub-name,
+    .sub-price {
+      font-size: 1.05vw;
+      font-weight: 500;
+      line-height: 1.25vw;
+    }
+  }
+  .table-sub .sub-desc {
+    font-size: 0.901vw;
+    display: inline-block;
+    padding-bottom: 0.4vw;
+    font-weight: 300;
+    line-height: 1.25vw;
+  }
+  .react-switch {
+    vertical-align: middle;
+    margin-left: 0.2775vw;
+  }
+  .react-switch svg {
+    display: none;
+  }
+  .react-switch-bg {
+    height: 1.24875vw !important;
+    width: 3.46875vw !important;
+    margin: 0px;
+    position: relative;
+    background: #ffffff !important;
+    border-radius: 0.97125vw;
+    border: 0.5px solid #ffffff;
+    cursor: pointer;
+  }
+  .react-switch-handle {
+    height: 1.24875vw !important;
+    width: 1.24875vw !important;
+    background: linear-gradient(to bottom, #ee3a24, #f5f5f5) !important;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 50%;
+    position: absolute;
+    transform: translateX(2.01243vw);
+    top: 0.06993vw;
+    outline: 0px;
+    border: 0px;
+    transition: background-color 0.25s ease 0s, transform 0.25s ease 0s,
+      box-shadow 0.15s ease 0s;
+  }
+  .subscription-6-months,
+  .subscription-12-months {
+    font-weight: 700;
+    line-height: 1.24875vw;
+    color: #3a3a3a;
+    font-size: 1.04118vw;
+    margin: 0 0.555vw;
+  }
+  .subscription-6-months.active,
+  .subscription-12-months.active {
+    color: #ee3a24;
+  }
+  .toggle-switch {
+    text-align: end;
+    margin: 1.11vw 0;
+  }
+  .ten-percent-off {
+    font-weight: 400;
+    font-size: 0.90243vw;
+    line-height: 1.24875vw;
+    position: relative;
+    top: -0.555vw;
+    left: -0.555vw;
+    color: #b01f8d;
+  }
+  .continue {
+    border: 1px solid #ee3a24;
+    border-radius: 0.20868vw;
+    // padding: 0.8325vw 2.775vw;
+    width: 14.36118vw;
+    height: 3.0525vw;
+    font-weight: 500;
+    line-height: 1.24875vw;
+    font-size: 0.90243vw;
+    color: #ee3a24;
+    background-color: #ffffff;
+    cursor: pointer;
+  }
+  .continue.active {
+    background-color: #ee3a24;
+    border-radius: 0.20868vw;
+    padding: 0.8325vw 2.775vw;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,30 @@
+.three_js {
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s;
+    z-index: 3 !important;
+  }
+
+  .overlay_ready {
+    pointer-events: none;
+    display: none !important;
+  }
+
+  .overlay_notready {
+    background-color: #000000;
+    opacity: 0.4;
+  }
+
+  .overlay.clicked {
+    pointer-events: none;
+    opacity: 1;
+  }
+}

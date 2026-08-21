@@ -1,0 +1,374 @@
+.three_js {
+  .no-text-select {
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  .canvas3d {
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .isBrowser_joystick {
+    display: none !important;
+  }
+
+  .dynamic_joystick {
+    position: absolute;
+    display: flex;
+    z-index: 1 !important;
+    width: 30px;
+    height: 30px;
+    bottom: 90px;
+    left: 90px;
+    transition: all 1s;
+  }
+
+  .joystick_no_event {
+    pointer-events: none !important;
+    opacity: 0.5 !important;
+  }
+
+  #nipple_0_0 .back {
+    all: none;
+    background-image: url("../../../assets/images/joystick_back.svg") !important;
+    background-size: contain !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+  }
+  #nipple_0_0 .front {
+    all: none;
+    background-image: url("../../../assets/images/joystick_front.svg") !important;
+    background-size: contain !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+  }
+  #nipple_1_1 .back {
+    all: none;
+    background-image: url("../../../assets/images/joystick_back.svg") !important;
+    background-size: contain !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+  }
+  #nipple_1_1 .front {
+    all: none;
+    background-image: url("../../../assets/images/joystick_front.svg") !important;
+    background-size: contain !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+  }
+
+  .dynamic_joystick.show {
+    cursor: pointer;
+    opacity: 1;
+  }
+  .dynamic_joystick.show {
+    height: 0px;
+    width: 0px;
+  }
+
+  .dynamic_joystick.noshow {
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  .dynamic_joystick:hover {
+    cursor: grab !important;
+  }
+
+  .Joystick {
+    flex: 1;
+  }
+
+  .Joystick .debug {
+    display: flex;
+  }
+  .Joystick ul,
+  .Joystick li {
+    text-align: left;
+  }
+
+  .ReactFullScreen {
+    font-family: sans-serif;
+  }
+
+  .icon_react {
+    width: 80px;
+    height: 80px;
+  }
+
+  .App {
+    height: 100vh;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+  }
+
+  .fullscreen_icon {
+    appearance: none;
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0;
+    text-align: inherit;
+    font: inherit;
+    border-radius: 0;
+    cursor: pointer;
+    position: absolute;
+    z-index: 11 !important;
+    width: 50px;
+    height: 50px;
+    bottom: 10px;
+    right: 10px;
+  }
+  .music_icon {
+    appearance: none;
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0;
+    text-align: inherit;
+    font: inherit;
+    border-radius: 0;
+    cursor: pointer;
+    position: absolute;
+    z-index: 1 !important;
+    width: 60px;
+    height: 60px;
+    /* bottom: 75px; */
+    top: 65px;
+    right: 13px;
+  }
+  .rotate-warning-container {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100vh;
+    height: 100svh;
+    width: 100vw;
+    width: 100svw;
+    font-size: 30;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: black;
+    z-index: 13 !important;
+  }
+
+  .phone {
+    height: 50px;
+    width: 100px;
+    border: 3px solid white;
+    border-radius: 10px;
+    animation: rotate 1.5s ease-in-out infinite alternate;
+    /* display: none; */
+  }
+
+  .message {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-size: 1em;
+    margin-top: 40px;
+    text-align: center;
+  }
+  .first {
+    margin-block-end: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .second {
+    margin-block-start: 0px;
+  }
+
+  @keyframes rotate {
+    0% {
+      transform: rotate(0deg);
+    }
+    50% {
+      transform: rotate(-90deg);
+    }
+    100% {
+      transform: rotate(-90deg);
+    }
+  }
+
+  @media only screen and (orientation: portrait) {
+    .phone,
+    .message,
+    .rotate-warning-container {
+      display: flex;
+    }
+    .main-container {
+      display: none;
+    }
+  }
+
+  @media only screen and (orientation: landscape) {
+    .phone,
+    .message,
+    .rotate-warning-container {
+      display: none;
+    }
+  }
+
+  @media only screen and (orientation: portrait) {
+    .main-container {
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      display: none;
+    }
+  }
+
+  .form-close-icon,
+  .product-close-icon {
+    height: 36px;
+    width: 36px;
+    background: radial-gradient(
+      100% 100% at 0% 0%,
+      rgba(255, 255, 255, 1) 0%,
+      rgba(255, 255, 255, 0.81) 100%
+    );
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  .heading-test-form_4 {
+    font-size: 20px;
+    font-family: InterRegular, Arial, Helvetica, sans-;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .sub-parent-form_4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    height: 200px;
+    width: 500px;
+    position: relative;
+  }
+
+  @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
+    .sub-parent-form_4 {
+      background-color: rgba(54, 50, 50, 0.55);
+      background: radial-gradient(
+        100% 100% at 10% 0%,
+        rgba(54, 50, 50, 0.5) 70%,
+        rgba(25, 23, 23, 0.5) 100%
+      );
+      -webkit-backdrop-filter: blur(20px) saturate(100%);
+      backdrop-filter: blur(20px) saturate(10%);
+    }
+  }
+
+  @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
+    .product-close-icon {
+      background-color: rgba(187, 173, 173, 0.55);
+      background: radial-gradient(
+        100% 100% at 0% 0%,
+        rgba(178, 174, 174, 0.4) 50%,
+        rgba(193, 187, 187, 0.6) 100%
+      );
+      -webkit-backdrop-filter: blur(30px) saturate(10%);
+      backdrop-filter: blur(20px) saturate(10%);
+      box-shadow: -5px -5px 250px 0px #ffffff05 inset;
+    }
+    .form-close-icon {
+      background-color: rgba(187, 173, 173, 0.55);
+      background: radial-gradient(
+        100% 100% at 0% 0%,
+        rgba(209, 200, 200, 0.4) 50%,
+        rgba(229, 227, 227, 0.6) 100%
+      );
+      -webkit-backdrop-filter: blur(30px) saturate(10%);
+      backdrop-filter: blur(20px) saturate(10%);
+      box-shadow: -5px -5px 250px 0px #ffffff05 inset;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .music_icon {
+      top: 30px;
+    }
+    .sub-parent-form_4 {
+      height: 110px;
+      width: 300px;
+    }
+    .heading-test-form_4 {
+      font-size: 13px;
+      text-align: center;
+    }
+  }
+
+  @media only screen and (min-width: 421px) and (max-width: 740px) {
+    .music_icon {
+      top: 36px;
+    }
+    .form-close-icon,
+    .product-close-icon {
+      height: 25px !important;
+      width: 25px !important;
+    }
+    .sub-parent-form_4 {
+      height: 160px;
+      width: 350px;
+    }
+    .heading-test-form_4 {
+      font-size: 15px;
+    }
+  }
+  @media only screen and (min-width: 741px) and (max-width: 770px) {
+    .music_icon {
+      top: 45px;
+    }
+    .form-close-icon,
+    .product-close-icon {
+      top: 8px;
+      right: 8px;
+    }
+    .sub-parent-form_4 {
+      height: 40%;
+      width: 48%;
+    }
+    .heading-test-form_4 {
+      font-size: 16px;
+    }
+  }
+
+  @media only screen and (min-width: 771px) and (max-width: 950px) {
+    .music_icon {
+      top: 50px;
+    }
+    .form-close-icon,
+    .product-close-icon {
+      height: 25px;
+      width: 25px;
+    }
+    .sub-parent-form_4 {
+      height: 40%;
+      width: 45%;
+    }
+    .heading-test-form_4 {
+      font-size: 16px;
+    }
+  }
+}

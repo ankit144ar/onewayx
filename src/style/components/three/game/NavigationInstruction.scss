@@ -1,0 +1,505 @@
+input:focus {
+  outline: none;
+  box-shadow: none;
+  border: 1px solid #ee3a24cc;
+}
+.MuiFormControl-root {
+  input:focus {
+    outline: none;
+    box-shadow: none;
+    border: none;
+  }
+}
+
+.navigation-instruction-dialog .MuiPaper-root.MuiDialog-paper {
+  max-width: 44.59vw;
+  width: 100%;
+  box-shadow: -5px -5px 250px 0px #ffffff05;
+  background: radial-gradient(
+    100% 100% at 0% 0%,
+    rgba(53, 38, 38, 0.4) 0%,
+    rgba(38, 26, 26, 0.1) 100%
+  );
+  backdrop-filter: blur(42px);
+
+  .navigation-instruction-container {
+    margin: 2.85vw 3.53vw;
+
+    h3 {
+      font-weight: 700;
+      text-align: center;
+      color: #ffffff;
+      font-size: 1.41vw;
+      line-height: 2.18vw;
+      // margin-top: 2.85vw;
+    }
+
+    .navigation-instruction-wrapper {
+      display: flex;
+      margin-top: 1.95vw;
+      justify-content: space-between;
+
+      hr {
+        color: #d9d9d9;
+        height: 141.8px;
+      }
+
+      .keys-instruction {
+        padding: 0 3.33vw 0 1.11vw;
+
+        .instruction-text {
+          font-weight: 700;
+
+          color: #ffffff;
+          font-size: 0.88vw;
+          line-height: 1.07vw;
+          margin-top: 1.11vw;
+        }
+      }
+
+      .click-drag {
+        padding: 0 1.9vw;
+        text-align: center;
+
+        p {
+          font-weight: 500;
+          text-align: center;
+          color: #ffffff;
+          font-size: 0.88vw;
+          line-height: 1.07vw;
+          margin-top: 1.11vw;
+        }
+      }
+
+      .double-click {
+        padding: 0 0 0 1.65vw;
+        text-align: center;
+
+        p {
+          font-weight: 500;
+          text-align: center;
+          color: #ffffff;
+          font-size: 0.88vw;
+          line-height: 1.07vw;
+          margin-top: 1.11vw;
+        }
+      }
+    }
+  }
+
+  .enter-btn {
+    text-align: center;
+    border: none;
+    position: relative;
+    top: 0.55vw;
+    left: 0.6255vw;
+    margin: 1.11vw 0 2vw;
+  }
+
+  button {
+    font-weight: 400;
+    text-align: center;
+    cursor: pointer;
+    color: #3f3636;
+    font-size: 1.25vw;
+    line-height: 1.25vw;
+    // margin-top: 2.85vw;
+    padding: 1.11vw 4.44vw;
+    background-color: #ffffff;
+    border: none;
+  }
+
+  .want-to-pay-game-container {
+    margin: 0 3.53vw;
+
+    h3 {
+      font-weight: 700;
+      text-align: center;
+      color: #ffffff;
+      font-size: 1.41vw;
+      line-height: 2.18vw;
+      // margin-top: 2.85vw;
+    }
+
+    .navigation-instruction-wrapper {
+      width: 100%;
+
+      input {
+        padding: 1.65vw 1.11vw;
+        max-width: calc(100% - 3.53vw);
+        width: 100%;
+        margin: 1.11vw 0 0 0;
+        border-radius: 1px;
+        border: 1px solid #ffffff;
+        background: transparent;
+        color: #ffffff;
+        font-size: 14px;
+      }
+
+      input::placeholder {
+        font-size: 14px;
+        font-weight: 500;
+        color: #e1e1e1;
+        letter-spacing: 2%;
+        line-height: 1.49vw;
+      }
+    }
+
+    .terms-condition {
+      text-align: left;
+
+      display: flex;
+      align-items: center;
+      margin: 0.55vw 0 1.11vw 0;
+      & > span:first-child {
+        padding: 0;
+        input[type="checkbox"] {
+          width: 100%;
+          height: 100%;
+          cursor: pointer;
+          color: #ffffff;
+        }
+        svg {
+          fill: #ffffff;
+        }
+      }
+      & > span:last-child {
+        font-size: 1.11vw;
+        color: #ffffff;
+        font-weight: 400;
+        line-height: 1.3209vw;
+        letter-spacing: 2%;
+        margin-left: 1.11vw;
+
+        a {
+          font-weight: 600;
+          color: #ffffff;
+          text-decoration: underline;
+          text-underline-offset: 0.2775vw;
+        }
+      }
+    }
+
+    .discount-code {
+      font-size: 1.25vw;
+      font-weight: 500;
+      color: #ffffff;
+      letter-spacing: 2%;
+      line-height: 1.49vw;
+      text-align: center;
+      margin: 1.11vw 0 1.65vw 0;
+    }
+
+    .code-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid #ffffff;
+      margin: 1.11vw 0 3.88vw 0;
+
+      p {
+        padding: 1.25vw 0 1.25vw 0;
+        margin: auto;
+        color: #e1e1e1;
+        font-size: 1.25vw;
+        font-weight: 700;
+        line-height: 1.25vw;
+      }
+
+      div {
+        position: relative;
+        right: 1.65vw;
+      }
+    }
+  }
+}
+
+.navigation-instruction-dialog .MuiBackdrop-root {
+  opacity: 0 !important;
+}
+
+.close {
+  display: flex;
+  justify-content: end;
+  position: relative;
+  right: 1.11vw;
+
+  .close-icon {
+    background: radial-gradient(
+        100% 100% at 0% 0%,
+        rgba(255, 255, 255, 0.4) 0%,
+        rgba(255, 255, 255, 0.81) 100%
+      )
+      /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+    box-shadow: -5px -5px 250px 0px #ffffff05 inset;
+    margin-top: 1.11vw;
+    width: 2.775vw;
+    height: 2.775vw;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+}
+
+.lostmessage-dialog .MuiPaper-root.MuiDialog-paper {
+  max-width: 52.03vw;
+  width: 100%;
+
+  box-shadow: -5px -5px 250px 0px #ffffff05;
+  background: radial-gradient(
+      100% 100% at 0% 0%,
+      rgba(53, 38, 38, 0.4) 0%,
+      rgba(38, 26, 26, 0.1) 100%
+    )
+    /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+  backdrop-filter: blur(42px);
+
+  .want-to-pay-game-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .want-to-pay-game-wrapper {
+      margin: 2.22vw 4.44vw;
+
+      h3 {
+        font-weight: 700;
+        text-align: center;
+        color: #ffffff;
+        font-size: 1.41vw;
+        line-height: 2.18vw;
+        // margin-top: 2.85vw;
+      }
+
+      .try-again {
+        font-size: 1.39vw;
+        line-height: 1.91vw;
+        color: #ffffff;
+        font-weight: 400;
+        text-align: center;
+        margin-bottom: 3.33vw;
+      }
+    }
+  }
+
+  .game-rules-container {
+    .game-rules-wrapper {
+      h3 {
+        font-weight: 700;
+        text-align: center;
+        color: #ffffff;
+        font-size: 1.41vw;
+        line-height: 2.18vw;
+        // margin-top: 2.85vw;
+      }
+
+      .ans-text {
+        font-size: 1.25vw;
+        line-height: 1.49vw;
+        color: #ffffff;
+        font-weight: 500;
+        letter-spacing: 2%;
+        text-align: center;
+        margin: 1.11vw 0;
+      }
+
+      .enter-btn {
+        text-align: center;
+        border: none;
+        position: relative;
+
+        margin: 2.22vw 0 3.33vw 0;
+      }
+
+      button {
+        font-weight: 400;
+        text-align: center;
+        cursor: pointer;
+        color: #3f3636;
+        font-size: 1.25vw;
+        line-height: 1.25vw;
+        // margin-top: 2.85vw;
+        padding: 1.11vw 4.44vw;
+        background-color: #ffffff;
+        border: none;
+      }
+    }
+  }
+}
+
+.quiz-dialog .MuiPaper-root.MuiDialog-paper {
+  max-width: 27.06vw;
+  width: 100%;
+  box-shadow: -5px -5px 250px 0px #ffffff05;
+  background: radial-gradient(
+      100% 100% at 0% 0%,
+      rgba(53, 38, 38, 0.4) 0%,
+      rgba(38, 26, 26, 0.1) 100%
+    )
+    /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+  backdrop-filter: blur(42px);
+
+  .quiz-dialog-container {
+    margin: 2.85vw 1.07vw;
+
+    .quiz-dialog-wrapper {
+      margin-bottom: 1.11vw;
+      h4 {
+        font-size: 1.25vw;
+        font-weight: 500;
+        line-height: 1.49vw;
+        text-align: center;
+        letter-spacing: 2%;
+        color: #ffffff;
+      }
+
+      .questions-container {
+        margin: 1.11vw 4.995vw;
+
+        .questions {
+          margin: 0.55vw 0;
+          border-radius: 2.775vw;
+          gap: 0.6938vw;
+          padding: 0.55vw 3.33vw;
+          border: 1px solid #ffffff;
+          background: #ffffff;
+
+          p {
+            line-height: 1.25vw;
+            font-size: 1.25vw;
+            color: #3f3636;
+            text-align: center;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .navigation-instruction-dialog .MuiPaper-root.MuiDialog-paper {
+    min-width: none;
+    max-width: none;
+    width: 480px;
+
+    .close .close-icon {
+      width: 30px;
+      height: 30px;
+    }
+
+    .want-to-pay-game-container {
+      h3 {
+        font-size: 20px;
+        line-height: normal;
+      }
+
+      h4,
+      p {
+        font-size: 18px;
+        line-height: normal;
+      }
+      h4 {
+        margin: 15px 0;
+      }
+
+      .navigation-instruction-wrapper input {
+        padding: 10px 15px;
+        font-size: 16px;
+        line-height: 16px;
+        box-sizing: border-box;
+        margin: 15px 0 ;
+      }
+
+      .terms-condition{
+        &>span:last-child{
+          font-size: 12px;
+        }
+      }
+    }
+
+    // .enter-btn {
+    //   margin: 15px 0 30px;
+    // }
+
+    .try-again {
+      margin: 12.5px 0;
+    }
+    button {
+      font-size: 16px;
+      line-height: normal;
+      padding: 10px 15px;
+      border-radius: 2px;
+    }
+
+    p,
+    button {
+      font-size: 16px;
+      line-height: normal;
+    }
+  }
+  .navigation-instruction-dialog
+    .MuiPaper-root.MuiDialog-paper
+    .want-to-pay-game-container
+    .discount-code {
+    font-size: 16px;
+    line-height: 16px;
+    margin: 15px 0;
+  }
+  .navigation-instruction-dialog
+    .MuiPaper-root.MuiDialog-paper
+    .want-to-pay-game-container
+    .code-container
+    p {
+    font-size: 16px;
+    line-height: 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .navigation-instruction-dialog .MuiPaper-root.MuiDialog-paper {
+    min-width: none;
+    max-width: none;
+    width: 95%;
+    padding: 10px;
+    margin: 0 2.5%;
+  }
+  .navigation-instruction-dialog.isMobile.MuiModal-root
+    .css-19do60a-MuiDialog-container {
+    display: flex !important;
+    align-items: end !important;
+  }
+}
+
+// @keyframes spin{
+//   0% {
+//     transform: rotate(-52.1336deg);
+//   }
+//   100% {
+//       transform: rotate(307.866deg);
+//   }
+// }
+
+// @keyframes continueSpin{
+//   0% {
+//     transform: rotate(-52.1336deg);
+//   }
+//   100% {
+//       transform: rotate(307.866deg);
+//   }
+// }
+
+// @keyframes  stopSpin {
+//   0% {
+//     transform: rotate(-52.1336deg);
+//   }
+//   100% {
+//       transform: rotate(1314.9deg);
+//   }
+// }
+
+// .sc-dlfnbm.started-spinning{
+//   animation: 0.52s cubic-bezier(0.71, -0.29, 0.96, 0.9) 0s 1 normal forwards running spin, 0.15s linear 0.52s 1 normal forwards running continueSpin, 1.6s cubic-bezier(0, 0, 0.35, 1.02) 0.67s 1 normal forwards running stopSpin;
+// }

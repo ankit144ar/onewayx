@@ -1,0 +1,50 @@
+.quiz {
+    margin: 0rem auto 1rem;
+    padding: 1rem 2rem;
+    box-sizing: border-box;
+
+    ul{
+        flex-direction: column;
+        gap: .1vw;
+        margin-top:1rem;
+        li{
+            // width: 100px;
+            text-align: center;
+            gap: 1%;
+            button{
+                width:100%;
+                cursor:pointer;
+                box-sizing: border-box;
+                margin: 0.55vw 0;
+                border-radius: 2.775vw;
+                gap: 0.6938vw;
+                padding: 0.55vw 3.33vw;
+                border: 1px solid #FFFFFF;
+                background: #FFFFFF;
+            }
+        }
+    }
+}
+.quiz-instruction{
+    color: #fff;
+    font-size: 1.25vw;
+    font-weight: 500;
+    line-height: 1.49vw;
+    margin: 1.5vw 0 1.2vw;
+}
+.quiz-question{
+    font-size: 1.25vw;
+    font-weight: 500;
+    line-height: 1.49vw;
+    text-align: center;
+    letter-spacing: 2%;
+    color: #FFFFFF;
+}
+.try-again{
+    font-size: 1.39vw;
+    line-height: 1.91vw;
+    color: #FFFFFF;
+    font-weight: 400;
+    text-align: center;
+    margin: .5vw 0 0.75vw;
+}
