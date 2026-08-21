@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "Inter";
+    src: local("Inter"),
+     url("../../fonts/inter/Inter-VariableFont.ttf") format("truetype");
+   }
+@mixin primeFont() {
+    font-family: "Inter";
+}

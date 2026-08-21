@@ -1,0 +1,177 @@
+@import '../assests/styles/mixins';
+nav .custom-create-title{
+    width: 100%;
+    flex-basis: 100%;
+    font-family: Inter;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 22px;
+    letter-spacing: 0em;
+    text-align: center;
+    color: #EE3A24;
+}
+.play-icon-button{
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #EE3A24;
+    background-color: transparent;
+    color: #EE3A24;
+    line-height: 16.94px;
+    transition: 0.2s ease-in-out all;
+    cursor: pointer;
+    padding: 0px;
+    border: none;
+}
+.play-icon-button svg{
+    width: 80%;;
+}
+.play-icon-button:hover svg path{
+    stroke: white;
+}
+.play-icon-button:hover svg{
+    fill:#EE3A24 ;
+}
+.header {
+    width: 100%;
+    background-color: $color_white;
+    z-index: 1;
+    position: relative;
+}
+.header-absolute{
+    position: absolute !important;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+    background: rgba(256,256,256,.55);
+}
+nav {
+    max-width: 96%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+nav img{
+    width: 80%;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.flex-list-item{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+
+//   LOADER COMPONENT
+/* Loader */
+.mesh-loader {
+    position: fixed;
+    background-color: rgb(0, 0, 0, 0.2);
+    height: 100vh;
+    width: 100vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999999;
+}
+
+.mesh-loader .circle {
+    width: 25px;
+    height: 25px;
+    position: fixed;
+    background: #2962ff;
+    border-radius: 50%;
+    margin: -12.5px;
+    -webkit-animation: mesh 3s ease-in-out infinite;
+    animation: mesh 3s ease-in-out infinite -1.5s;
+}
+
+.mesh-loader>div .circle:last-child {
+    -webkit-animation-delay: 0s;
+    animation-delay: 0s;
+}
+
+.mesh-loader>div {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 99999999999;
+}
+
+.mesh-loader>div:last-child {
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+.blurred-background{
+    filter: blur(10px);
+}
+/* Loader */
+
+@-webkit-keyframes mesh {
+    0% {
+        -webkit-transform-origin: 50% -100%;
+        transform-origin: 50% -100%;
+        -webkit-transform: rotate(0);
+        transform: rotate(0);
+    }
+
+    50% {
+        -webkit-transform-origin: 50% -100%;
+        transform-origin: 50% -100%;
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+
+    50.00001% {
+        -webkit-transform-origin: 50% 200%;
+        transform-origin: 50% 200%;
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform-origin: 50% 200%;
+        transform-origin: 50% 200%;
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes mesh {
+    0% {
+        -webkit-transform-origin: 50% -100%;
+        transform-origin: 50% -100%;
+        -webkit-transform: rotate(0);
+        transform: rotate(0);
+    }
+
+    50% {
+        -webkit-transform-origin: 50% -100%;
+        transform-origin: 50% -100%;
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+
+    50.00001% {
+        -webkit-transform-origin: 50% 200%;
+        transform-origin: 50% 200%;
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform-origin: 50% 200%;
+        transform-origin: 50% 200%;
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+//   LOADER COMPONENT

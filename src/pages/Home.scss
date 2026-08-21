@@ -1,0 +1,106 @@
+@import '../assests/styles/mixins';
+@import '../assests/styles/colors';
+@import '../components/Button.scss';
+.hero-section{
+ .row .col{
+        z-index: 1;
+    }
+    .row.row-1{
+        align-items: center;
+        position:relative;
+        justify-content: center;
+        margin: 22px auto;
+    }
+    .row-1:after,.row-1:before {
+        content: "";
+        position: absolute;
+        width: 316.97px;
+        height: 316.97px;
+        flex-shrink: 0;
+        border-radius: 316.97px; 
+    }
+    .row-1:after{
+        background: $primary-color;
+        filter: blur(154.14999389648438px);
+        top: -25.69px;
+        left: -51px;
+    }
+    .row-1:before {
+        background: #9747FF;
+        filter: blur(154.14999389648438px);
+        bottom: -25.69px;
+        right: -51px;
+    }
+
+    .row-1 .col-a{
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        background-image: url('../assests/images/tablet.png');
+        // padding: 26px 25px 20px 27px;
+        padding: 1.9% 1.6% 1.4% 2%;
+        background-repeat: no-repeat;
+        background-size: 100% 86%;
+        overflow: hidden;
+        aspect-ratio: 556/364;
+        background-position: center;
+    }
+    .video{
+        overflow: hidden;
+        border-radius: 10px;
+        position: relative;
+        .pause-icon {
+            cursor: pointer;
+            position: absolute;
+            left: 0%;
+            top: 35%;
+            width: -webkit-fill-available;
+        }
+    }
+    .video iframe{
+        width: 100%;
+        // need to remove height later
+        height: 75vh;
+    }
+    .heading{
+    @include primeFont();
+        font-size: $headingFont;
+        font-weight: 900;
+        line-height: 46px;
+        letter-spacing: 0em;
+        color: $primary-color;
+    }
+    .col-b{
+        text-align: center;
+    }
+    .col-b .text{
+        max-width: 378px;
+        width: 100%;
+        margin: 2.25rem auto;
+
+    }
+    .col-b .button{
+        @extend .button;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: max-content;
+        gap: 8px;
+        margin: 0 auto 10px;
+        font-weight: 900;
+        font-size: 22px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+
+    }
+}
+
+@media (max-width: 1100px) {
+    .row{
+        flex-direction: column;
+    }
+    .hero-section .col-7{
+        width: 100% !important; 
+    }
+  }

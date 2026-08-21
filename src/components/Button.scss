@@ -1,0 +1,33 @@
+@import '../assests/styles/mixins';
+
+.button{
+    font-weight: 600;
+    font-size: $buttonFonts;
+    border-radius: 4px;
+    border: 1px solid $primary-color;
+    background-color: transparent;
+    color: $primary-color;
+    line-height: 16.94px;
+    padding: 5px 24px;
+    transition: .2s ease-in-out all;
+    cursor: pointer;
+}
+.button:hover{
+    background-color: $primary-color;
+    color: $color_white;
+}
+.button:active{
+    background-color: $secondary-color;
+    border-color: $secondary-color ;
+    color: $color_white;
+}
+.button svg{
+    background: transparent;
+    transition: .2s ease-in-out all;
+}
+.button svg path{
+    fill: $primary-color;
+}
+.button:hover svg path{
+    fill: $color_white;
+}

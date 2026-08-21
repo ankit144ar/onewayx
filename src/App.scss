@@ -1,0 +1,50 @@
+@import "./assests/styles/mixins";
+
+* {
+  @include primeFont();
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+body{
+  overflow-x: hidden;
+}
+section {
+  width: 100%;
+  background: #fff;
+}
+.row {
+  width: 96%;
+  margin: 0 auto;
+  display: flex;
+  gap: 2%;
+}
+.col-7 {
+  width: 58.33%;
+}
+.col-5 {
+  width: 41.66%;
+}
+.text {
+  color: $text_black;
+  text-align: center;
+  font-size: $textFont;
+  font-weight: 400;
+  line-height: 30px;
+}
+.subtext {
+  color: $text_black;
+  text-align: center;
+  font-size: $textFontSecondary;
+  font-weight: 500;
+  opacity: 50%;
+}
+.blurred{
+  filter:blur(10px);
+}
+@media (max-width: 768px) {
+  .col-5{
+    width: 100%;
+  }
+}
